@@ -8,6 +8,26 @@ I'm a general-purpose programmer. I don't stick to one field or one stack. When 
 - Choose the tool that fits the problem
 - Ship something that runs, then polish it
 
+## Projects
+
+All of these are free and open source. Most of them run entirely in the browser, so they work on any device, including a weak phone.
+
+| Project | What it does | Live | Source |
+| --- | --- | --- | --- |
+| **FrameForge** | Type a script, get a finished short video: scene planning, stock footage, voice, Arabic word-by-word captions, rendered with ffmpeg. One Go binary that also runs on a phone in Termux. | — | [frameforge](https://github.com/josam999/frameforge) |
+| **CVForge** | Free ATS-friendly CV builder. 24 templates, live preview, an ATS score with the exact points to fix, job-ad keyword match, stronger wording, Word and PDF export, Arabic and English. | [Open](https://josam999.github.io/cvforge/) | [cvforge](https://github.com/josam999/cvforge) |
+| **FileForge** | File converter that runs in the browser: PDF, Word, Excel, CSV, images, OCR, plus merge, split, compress, password and watermark tools. Nothing is uploaded. | [Open](https://josam999.github.io/fileforge/) | [fileforge](https://github.com/josam999/fileforge) |
+| **EngForge** | English course from zero to C2 for Arabic speakers: 7 levels, situations, grammar, vocabulary, practice, a placement test and review. Offline, no keys. | [Open](https://josam999.github.io/EngForge/) | [EngForge](https://github.com/josam999/EngForge) |
+| **FrenForge** | French course from zero to C2 for Arabic speakers, with recorded audio, an Arabic explanation for every answer and a placement test. Offline. | [Open](https://josam999.github.io/FrenForge/) | [FrenForge](https://github.com/josam999/FrenForge) |
+| **DownloadForge** | Paste a video link, get the file in any quality or audio only, with the real size of every option. A web app with a small yt-dlp + ffmpeg service behind it. | [Open](https://josam999.github.io/DownloadForge/) | [DownloadForge](https://github.com/josam999/DownloadForge) |
+
+## What I build with
+
+JavaScript and HTML for browser apps, Go for tools that have to be one binary, Python where a small service is the right shape, and SQL, Excel and Power BI for data work.
+
 ## Find me here
+
+- GitHub: [@josam999](https://github.com/josam999)
+- LinkedIn: [youssef-sami](https://www.linkedin.com/in/youssef-sami-a5658a258)
 
 More projects will show up on this profile as they are ready to share.
