@@ -20,6 +20,7 @@ All of these are free and open source. Most of them run entirely in the browser,
 | **EngForge** | English course from zero to C2 for Arabic speakers: 7 levels, 70 units, recorded audio, British and American accent notes, a listening test, a placement test and spaced review. Offline, no keys. | [Open](https://josam999.github.io/EngForge/) | [EngForge](https://github.com/josam999/EngForge) |
 | **FrenForge** | French course from zero to C2 for Arabic speakers, with recorded audio, an Arabic explanation for every answer and a placement test. Offline. | [Open](https://josam999.github.io/FrenForge/) | [FrenForge](https://github.com/josam999/FrenForge) |
 | **DownloadForge** | Paste a video link, get the file in any quality or audio only, with the real size of every option. A web app with a small yt-dlp + ffmpeg service behind it. | [Open](https://josam999.github.io/DownloadForge/) | [DownloadForge](https://github.com/josam999/DownloadForge) |
+| **ImageForge** | Image editor that runs in the browser: crop with touch handles, straighten and free angle, rotate and flip, resize, brightness/contrast/exposure/saturation/temperature, filters you can build, name and save, text, brush and shapes, undo and redo, and PNG or JPG export at full size. A camera inside it previews the filter live and drops the shot into the editor. Nothing is uploaded. | [Open](https://josam999.github.io/ImageForge/) | [ImageForge](https://github.com/josam999/ImageForge) |
 
 ## What I build with
 
