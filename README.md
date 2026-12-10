@@ -25,7 +25,6 @@ All of these are free and open source. Most of them run entirely in the browser,
 | **DownloadForge** | Paste a video link, get the file in any quality or audio only, with the real size of every option. A web app with a small yt-dlp + ffmpeg service behind it. | [Open](https://josam999.github.io/DownloadForge/) | [DownloadForge](https://github.com/josam999/DownloadForge) |
 | **ImageForge** | Image editor that runs in the browser: crop with touch handles, straighten and free angle, rotate and flip, resize, brightness/contrast/exposure/saturation/temperature, filters you can build, name and save, text, brush and shapes, undo and redo, and PNG or JPG export at full size. A camera inside it previews the filter live and drops the shot into the editor. Nothing is uploaded. | [Open](https://josam999.github.io/ImageForge/) | [ImageForge](https://github.com/josam999/ImageForge) |
 | **DataForge** | Free Arabic data-analysis course: Excel, SQL, statistics, algorithms and Power BI, with exercises that run in the page, a placement test and a glossary. No account, no server. | [Open](https://josam999.github.io/DataForge/) | [DataForge](https://github.com/josam999/DataForge) |
-| **ToonForge** | A browser demo of 2D cartoon animation: a joint rig, pose-to-pose keyframes, in-betweens computed from the rig, and a frame-exact recorder. One character, five clips, no account. | [Open](https://josam999.github.io/ToonForge/) | [ToonForge](https://github.com/josam999/ToonForge) |
 
 ## What I build with
 
