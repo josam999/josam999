@@ -25,6 +25,13 @@ All of these are free and open source. Most of them run entirely in the browser,
 | **DownloadForge** | Paste a video link, get the file in any quality or audio only, with the real size of every option. A web app with a small yt-dlp + ffmpeg service behind it. | [Open](https://josam999.github.io/DownloadForge/) | [DownloadForge](https://github.com/josam999/DownloadForge) |
 | **ImageForge** | Image editor that runs in the browser: crop with touch handles, straighten and free angle, rotate and flip, resize, brightness/contrast/exposure/saturation/temperature, filters you can build, name and save, text, brush and shapes, undo and redo, and PNG or JPG export at full size. A camera inside it previews the filter live and drops the shot into the editor. Nothing is uploaded. | [Open](https://josam999.github.io/ImageForge/) | [ImageForge](https://github.com/josam999/ImageForge) |
 | **DataForge** | Free Arabic data-analysis course: Excel, SQL, statistics, algorithms and Power BI, with exercises that run in the page, a placement test and a glossary. No account, no server. | [Open](https://josam999.github.io/DataForge/) | [DataForge](https://github.com/josam999/DataForge) |
+
+## أحدث المشاريع
+
+The newest four, continuing the list above.
+
+| Project | What it does | Live | Source |
+| --- | --- | --- | --- |
 | **MailForge** | Disposable inbox that runs in the browser: a temporary address that takes mail for about an hour, and the verification code pulled out of the message so you can copy it in one tap. No server, receive only. The inbox is public, and many sites reject these domains. | [Open](https://josam999.github.io/MailForge/) | [MailForge](https://github.com/josam999/MailForge) |
 | **DevForge** | Ten developer tools in one page, all client side: JSON format and validate, Base64, hashes, password generator, UUID, URL encode and decode, JWT decode, Unix timestamps, text diff, HTML entities. No account, nothing uploaded. The JWT is decoded, not verified; MD5 and SHA-1 are not for security; JSON numbers past 2^53 lose precision. | [Open](https://josam999.github.io/DevForge/) | [DevForge](https://github.com/josam999/DevForge) |
 | **TermForge** | 24 terminal tools for Termux, fourteen in Python on the standard library only and ten in Go shipped as prebuilt binaries, grouped into six categories: data, files, text, security, network and utilities. Nothing to install beyond the one-line script, no server. | — | [TermForge](https://github.com/josam999/TermForge) |
