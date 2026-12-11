@@ -2,7 +2,7 @@
 
 I'm a general-purpose programmer. I don't stick to one field or one stack. When an idea grabs me, I pick the right tools and build it, from first prototype to something that works.
 
-**Start here: [josam999.github.io](https://josam999.github.io/)** — one page with every tool below. All of them are free, and most run entirely in your browser.
+**Start here: [josam999.github.io](https://josam999.github.io/)** — one page with every browser tool below. All of them are free, and most run entirely in your browser.
 
 ## How I work
 
@@ -16,7 +16,7 @@ All of these are free and open source. Most of them run entirely in the browser,
 
 | Project | What it does | Live | Source |
 | --- | --- | --- | --- |
-| **All projects** | The hub: every tool below in one page, what each one does, and a direct link. | [Open](https://josam999.github.io/) | [josam999.github.io](https://github.com/josam999/josam999.github.io) |
+| **All projects** | The hub: every browser tool below in one page, what each one does, and a direct link. FrameForge and TermForge are not web pages, so they are on GitHub only. | [Open](https://josam999.github.io/) | [josam999.github.io](https://github.com/josam999/josam999.github.io) |
 | **FrameForge** | Type a script, get a finished short video: scene planning, stock footage, voice, Arabic word-by-word captions, rendered with ffmpeg. One Go binary that also runs on a phone in Termux. | — | [frameforge](https://github.com/josam999/frameforge) |
 | **CVForge** | Free ATS-friendly CV builder. 24 templates, live preview, an ATS score with the exact points to fix, job-ad keyword match, stronger wording, Word and PDF export, Arabic and English. | [Open](https://josam999.github.io/cvforge/) | [cvforge](https://github.com/josam999/cvforge) |
 | **FileForge** | File converter that runs in the browser: PDF, Word, Excel, CSV, images, OCR, plus merge, split, compress, password and watermark tools. Nothing is uploaded. | [Open](https://josam999.github.io/fileforge/) | [fileforge](https://github.com/josam999/fileforge) |
@@ -26,7 +26,7 @@ All of these are free and open source. Most of them run entirely in the browser,
 | **ImageForge** | Image editor that runs in the browser: crop with touch handles, straighten and free angle, rotate and flip, resize, brightness/contrast/exposure/saturation/temperature, filters you can build, name and save, text, brush and shapes, undo and redo, and PNG or JPG export at full size. A camera inside it previews the filter live and drops the shot into the editor. Nothing is uploaded. | [Open](https://josam999.github.io/ImageForge/) | [ImageForge](https://github.com/josam999/ImageForge) |
 | **DataForge** | Free Arabic data-analysis course: Excel, SQL, statistics, algorithms and Power BI, with exercises that run in the page, a placement test and a glossary. No account, no server. | [Open](https://josam999.github.io/DataForge/) | [DataForge](https://github.com/josam999/DataForge) |
 
-## أحدث المشاريع
+## Newest projects
 
 The newest four, continuing the list above.
 
